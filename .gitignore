@@ -1,0 +1,85 @@
+# Unreal Engine generated / local
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Build/
+Build/Receipts/
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+*.pdb
+*.opendb
+*.xcodeproj
+*.xcworkspace
+.vs/
+.idea/
+.vscode/
+*.user
+*.userprefs
+FileOpenOrder
+*-Debug-*
+*.log
+*.log.*
+
+# Backups and local scratch
+*.bak
+*.bak_*
+*.bak.*
+*.uproject.bak*
+*_backup.uasset
+*_backup.umap
+
+# Epic MetaHuman character and Fab MetaHuman clothing
+# (not redistributable in a public source repo; the game falls back to the CC0 Hero mesh)
+Content/Characters/MetaHuman/
+Content/Outfits/
+
+# Raw third-party source packs (already imported into Content/; see THIRD_PARTY.md)
+ThirdParty/
+
+# One-off probe / outfit / backup scripts (keep the real editor tools)
+Scripts/_scratch/
+Scripts/__pycache__/
+Scripts/*.pyc
+Scripts/H*.py
+Scripts/Probe*.py
+Scripts/MHP*.py
+Scripts/MHB*.py
+Scripts/MHC*.py
+Scripts/MHTry*.py
+Scripts/BuildOutfit.py
+Scripts/FetchOutfit.py
+Scripts/Backup*.py
+Scripts/Dbg*.py
+Scripts/Inspect*.py
+Scripts/HookupQ.py
+Scripts/ImportQ.py
+Scripts/IKRigsQ.py
+Scripts/ResetBPQuinn.py
+Scripts/RetargetAnimsQ.py
+Scripts/RTGQ.py
+Scripts/RTGQ2.py
+Scripts/ShotPoses.py
+Scripts/shots.ps1
+Scripts/buildshot.ps1
+Scripts/buildonly.ps1
+Scripts/FixMat.py
+Scripts/BuildCourse_*.py
+Scripts/new_s10_16.txt
+Scripts/new_turrets.txt
+
+# Scratch map and audio working copies
+Content/Maps/ProbeMap.umap
+SourceAudio/cpp/
+SourceAudio/*.zip
+SourceAudio/BuildCourse_v2.py
+
+# OS / editor junk
+Thumbs.db
+Desktop.ini
+.DS_Store
+ehthumbs.db
