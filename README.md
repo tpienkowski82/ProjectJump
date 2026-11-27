@@ -141,8 +141,6 @@ See **[THIRD_PARTY.md](THIRD_PARTY.md)** for the full list. In short:
 
 ## What I learned
 
-> ## What I Learned
-
 Project Jump started as a way for me to challenge myself and learn more about game development using Unreal Engine 5, C++, and Python. Going into this project, I had a basic understanding of programming, but developing a game from the ground up taught me how different systems need to work together to create a playable experience.
 
 Throughout development, I learned how to implement character movement, ledge grabbing, platform mechanics, health systems, checkpoints, power-ups, and user interfaces. I also learned how to use Python to automate level generation, which made building and modifying the course much more efficient.
