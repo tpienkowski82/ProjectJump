@@ -141,7 +141,15 @@ See **[THIRD_PARTY.md](THIRD_PARTY.md)** for the full list. In short:
 
 ## What I learned
 
-> **Placeholder for the author.** This section is intentionally left for Tom Pienkowski to fill in with a first-person account of what this project taught him (for example: Unreal C++ and Enhanced Input, procedural level generation in editor Python, animation retargeting, or shipping a playable vertical slice). Please replace this box with your own words before pointing recruiters here — don't leave the placeholder in a portfolio tab.
+> ## What I Learned
+
+Project Jump started as a way for me to challenge myself and learn more about game development using Unreal Engine 5, C++, and Python. Going into this project, I had a basic understanding of programming, but developing a game from the ground up taught me how different systems need to work together to create a playable experience.
+
+Throughout development, I learned how to implement character movement, ledge grabbing, platform mechanics, health systems, checkpoints, power-ups, and user interfaces. I also learned how to use Python to automate level generation, which made building and modifying the course much more efficient.
+
+One of the biggest challenges was troubleshooting problems and understanding why certain mechanics did not work as expected. A lot of the development process involved researching, experimenting, testing, and making adjustments until things worked properly. This helped me become more comfortable with debugging, organizing my code, and breaking larger problems into smaller, more manageable tasks.
+
+While there is still plenty for me to learn, I am proud of how far this project has come. Taking an initial idea and turning it into a playable game on my own has given me more confidence in my programming abilities. I look forward to continuing to improve my skills and applying what I have learned to future projects.
 
 ## License
 
